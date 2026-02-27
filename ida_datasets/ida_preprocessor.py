@@ -27,7 +27,7 @@ import json
 import ida_auto
 import networkx as nx
 
-from ida_datasets import process_asm  # Download at https://github.com/Hustcw/CLAP/blob/main/scripts/process_asm.py
+import process_asm  # Download at https://github.com/Hustcw/CLAP/blob/main/scripts/process_asm.py
 
 
 class GeneralPreproc:
